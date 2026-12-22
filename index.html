@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hafiz Muhammad Noman — Power &amp; Water Utilities Modernization &amp; AI Leader</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --surface-alt: #f0f3f7;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --border: #e2e8f0;
+    --accent: #0b5ed7;
+    --accent-soft: #e8f1ff;
+    --accent-teal: #0d9488;
+    --shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    --radius: 14px;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0b192c;
+    --surface: #11223a;
+    --surface-alt: #162b47;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #1e3a5f;
+    --accent: #38bdf8;
+    --accent-soft: rgba(56, 189, 248, 0.14);
+    --accent-teal: #2dd4bf;
+    --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  body {
+    padding-bottom: 64px;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--text);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover {
+    color: var(--accent);
+  }
+
+  .theme-btn {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .theme-btn:hover {
+    border-color: var(--accent);
+  }
+
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  header.hero {
+    padding: 44px 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    flex-wrap: wrap-reverse;
+  }
+
+  .hero-text {
+    flex: 1 1 580px;
+  }
+
+  .kicker {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 4vw, 2.85rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 18px;
+    max-width: 680px;
+  }
+
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .badge {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .badge.highlight {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    display: inline-block;
+  }
+
+  [data-theme="dark"] .btn-primary {
+    color: #0b192c;
+  }
+
+  .btn-secondary {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    display: inline-block;
+  }
+
+  .monogram-wrap {
+    flex: 0 0 auto;
+    width: 136px;
+    height: 136px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-teal));
+    box-shadow: var(--shadow);
+  }
+
+  .monogram-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #0b192c;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .monogram-initials {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    line-height: 1;
+    color: #38bdf8;
+  }
+
+  .monogram-sub {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #cbd5e1;
+    margin-top: 6px;
+  }
+
+  section {
+    margin-top: 36px;
+  }
+
+  .section-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: var(--shadow);
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    margin-bottom: 6px;
+  }
+
+  .section-desc {
+    color: var(--text-muted);
+    font-size: 0.93rem;
+    margin-bottom: 22px;
+    max-width: 780px;
+  }
+
+  .chain-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  .step-btn {
+    background: var(--surface-alt);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 12px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--text);
+  }
+
+  .step-btn:hover {
+    border-color: var(--accent);
+  }
+
+  .step-btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+  }
+
+  .step-num {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .step-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: block;
+  }
+
+  .step-sub {
+    font-size: 0.76rem;
+    color: var(--text-muted);
+    display: block;
+    margin-top: 2px;
+  }
+
+  .chain-panel {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  .chain-panel h3 {
+    font-size: 1.08rem;
+    margin-bottom: 8px;
+    color: var(--text);
+  }
+
+  .chain-panel p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tag {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .kpi-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .ring-wrap {
+    position: relative;
+    width: 68px;
+    height: 68px;
+    flex-shrink: 0;
+  }
+
+  .ring-wrap svg {
+    transform: rotate(-90deg);
+    width: 68px;
+    height: 68px;
+  }
+
+  .ring-label {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    color: var(--text);
+  }
+
+  .kpi-info h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 3px;
+  }
+
+  .kpi-info p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+
+  .accordion {
+    border-top: 1px solid var(--border);
+  }
+
+  .acc-item {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .acc-header {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 15px 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text);
+    cursor: pointer;
+    text-align: left;
+  }
+
+  .acc-header span.icon {
+    color: var(--accent);
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+
+  .acc-body {
+    display: none;
+    padding: 0 4px 16px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+
+  .acc-item.open .acc-body {
+    display: block;
+  }
+
+  .acc-body ul {
+    padding-left: 18px;
+    margin-top: 6px;
+  }
+
+  .acc-body li {
+    margin-bottom: 6px;
+  }
+
+  .method-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+
+  .method-tab {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 0.83rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .method-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+
+  [data-theme="dark"] .method-tab.active {
+    color: #0b192c;
+  }
+
+  .chart-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 20px;
+    align-items: center;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+
+  @media (max-width: 760px) {
+    .chart-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .chart-svg-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .role-card {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+
+  .role-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+
+  .role-title {
+    font-size: 1.02rem;
+    font-weight: 800;
+  }
+
+  .role-date {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
+  }
+
+  .role-org {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+  }
+
+  .role-card ul {
+    padding-left: 18px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+
+  .role-card li {
+    margin-bottom: 5px;
+  }
+
+  .comp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+  }
+
+  .comp-box {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+  }
+
+  .comp-box h4 {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+
+  .comp-box p {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+  }
+
+  .pub-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+
+  .pub-item {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+  }
+
+  .pub-tag {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-teal);
+    margin-bottom: 4px;
+    display: block;
+  }
+
+  .pub-item h4 {
+    font-size: 0.92rem;
+    margin-bottom: 4px;
+  }
+
+  .pub-item p {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .contact-card {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+
+  .contact-card span {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+
+  .contact-card a, .contact-card strong {
+    font-size: 0.92rem;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  .contact-card a:hover {
+    color: var(--accent);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="brand">HAFIZ MUHAMMAD NOMAN</div>
+    <div class="nav-links">
+      <a href="#value-chain">Utility Value Chain</a>
+      <a href="#impact">Impact &amp; Reliability</a>
+      <a href="#methods">Engineering Methods</a>
+      <a href="#experience">Experience</a>
+      <a href="#architecture">Architecture &amp; Stack</a>
+      <a href="#speaking">Speaking</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeToggle" onclick="toggleTheme()">Theme: Light</button>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <header class="hero">
+    <div class="hero-text">
+      <div class="kicker">CRITICAL INFRASTRUCTURE &amp; UTILITIES MODERNIZATION LEADER</div>
+      <h1>Hafiz Muhammad Noman</h1>
+      <p class="subtitle">
+        Director / Principal Leader — Power &amp; Water Network Modernization, Operations &amp; Control, Enterprise Asset Management &amp; Utility AI | 15+ Years Across Saudi Arabia &amp; Pakistan
+      </p>
+      <div class="badge-row">
+        <span class="badge highlight">National Grid SA (70 GW+ Peak Load)</span>
+        <span class="badge">Power &amp; Water Networks</span>
+        <span class="badge">Riyadh, Saudi Arabia</span>
+        <span class="badge">SCE Registered Engineer</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#contact">Connect in Riyadh</a>
+        <a class="btn-secondary" href="https://www.linkedin.com/in/hafiz-muhammad-noman" target="_blank" rel="noopener">LinkedIn Profile (13k+ Followers)</a>
+      </div>
+    </div>
+    <div class="monogram-wrap" aria-label="Hafiz Muhammad Noman Monogram">
+      <div class="monogram-inner">
+        <div class="monogram-initials">HMN</div>
+        <div class="monogram-sub">Grid &amp; Utility AI</div>
+      </div>
+    </div>
+  </header>
+
+  <section id="value-chain" class="section-card">
+    <div class="kicker">END-TO-END POWER &amp; WATER UTILITY ARCHITECTURE</div>
+    <h2>Critical Infrastructure: From Control Room to Boardroom</h2>
+    <p class="section-desc">
+      Power grids and water transmission networks rarely fail for lack of physical assets. They fail when network planning, SCADA control rooms, and capital allocation operate in silos. Select any stage of the utility value chain below to inspect my architecture and delivery model.
+    </p>
+
+    <div class="chain-steps" id="chainSteps">
+      <button class="step-btn active" onclick="selectChain(0)">
+        <span class="step-num">01 / Network Planning</span>
+        <span class="step-title">Capacity &amp; Grid Expansion</span>
+        <span class="step-sub">EHV/HV Lines &amp; Trunk Networks</span>
+      </button>
+      <button class="step-btn" onclick="selectChain(1)">
+        <span class="step-num">02 / Operations &amp; Control</span>
+        <span class="step-title">National Control Centers</span>
+        <span class="step-sub">SCADA, EMS &amp; OSIsoft PI</span>
+      </button>
+      <button class="step-btn" onclick="selectChain(2)">
+        <span class="step-num">03 / OT/IT Integration</span>
+        <span class="step-title">Single Source of Truth</span>
+        <span class="step-sub">Smart Meters, GIS &amp; SAP</span>
+      </button>
+      <button class="step-btn" onclick="selectChain(3)">
+        <span class="step-num">04 / Asset Management</span>
+        <span class="step-title">Predictive Health &amp; Risk</span>
+        <span class="step-sub">Substations, Pumps &amp; Corridors</span>
+      </button>
+      <button class="step-btn" onclick="selectChain(4)">
+        <span class="step-num">05 / CAPEX &amp; Regulation</span>
+        <span class="step-title">Bankable Transformation</span>
+        <span class="step-sub">2040 Strategy &amp; Tariff Cycles</span>
+      </button>
+    </div>
+
+    <div class="chain-panel" id="chainPanel"></div>
+  </section>
+
+  <section id="impact" class="section-card">
+    <div class="kicker">MEASURABLE UTILITY OUTCOMES</div>
+    <h2>Improving Network Reliability, Asset Health &amp; Capital Efficiency</h2>
+    <p class="section-desc">
+      Combining engineering fundamentals with enterprise data governance turns raw OT telemetry into fewer outages, lower technical and commercial losses, and defensible regulatory CAPEX submissions.
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi-box">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 36 36">
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--border)" stroke-width="3.2"></circle>
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-dasharray="78, 100" stroke-linecap="round"></circle>
+          </svg>
+          <div class="ring-label">70 GW+</div>
+        </div>
+        <div class="kpi-info">
+          <h4>National Grid SA 2040 Strategy</h4>
+          <p>Target Data &amp; AI architecture across 95,000+ circuit km and 1,200+ EHV/HV substations.</p>
+        </div>
+      </div>
+
+      <div class="kpi-box">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 36 36">
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--border)" stroke-width="3.2"></circle>
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--accent-teal)" stroke-width="3.2" stroke-dasharray="45, 100" stroke-linecap="round"></circle>
+          </svg>
+          <div class="ring-label">~45%</div>
+        </div>
+        <div class="kpi-info">
+          <h4>Reliability KPI Improvement</h4>
+          <p>Achieved across a 25M-customer utility through targeted, data-driven network interventions.</p>
+        </div>
+      </div>
+
+      <div class="kpi-box">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 36 36">
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--border)" stroke-width="3.2"></circle>
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-dasharray="85, 100" stroke-linecap="round"></circle>
+          </svg>
+          <div class="ring-label">~USD 1Bn</div>
+        </div>
+        <div class="kpi-info">
+          <h4>Network Transformation Plan</h4>
+          <p>10-year technical architecture and CAPEX business case approved by board and regulator.</p>
+        </div>
+      </div>
+
+      <div class="kpi-box">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 36 36">
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--border)" stroke-width="3.2"></circle>
+            <circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--accent-teal)" stroke-width="3.2" stroke-dasharray="30, 100" stroke-linecap="round"></circle>
+          </svg>
+          <div class="ring-label">-30%</div>
+        </div>
+        <div class="kpi-info">
+          <h4>Outage &amp; Reactive Work Drop</h4>
+          <p>Centralized AMI, SAP PM, and SCADA analytics driving 25% operational efficiency gains.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion">
+      <div class="acc-item">
+        <button class="acc-header" onclick="toggleAcc(this)">
+          <span>Where utility digital &amp; network modernization programs typically stall</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li><strong>OT/IT Boundary Friction:</strong> Real-time historian data (OSIsoft PI) and SCADA telemetry remain isolated from enterprise asset registers (SAP PM) and GIS spatial network models.</li>
+            <li><strong>Disconnected AI Pilots:</strong> Data science models fail in control rooms when built without engineering context, data ownership rules, or compute/GPU capacity planning.</li>
+            <li><strong>Unfunded Roadmaps:</strong> Multi-year technology visions stall when not tied to 10-year CAPEX/OPEX frameworks and regulatory tariff recovery cycles.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-header" onclick="toggleAcc(this)">
+          <span>The 4-stage architecture &amp; delivery cycle I apply</span>
+          <span class="icon">+</span>
+        </button>
+        <div class="acc-body">
+          <ul>
+            <li><strong>1. Single Source of Truth:</strong> Establish strict OT/IT data governance across SCADA, PI System, AMI/MDM smart meters, GIS, and SAP.</li>
+            <li><strong>2. Control-Room Maturity Progression:</strong> Move operations systematically from descriptive reporting to diagnostic, predictive, and prescriptive decision support.</li>
+            <li><strong>3. Asset Risk Prioritization:</strong> Link transformer, pump, and corridor condition scoring directly to CAPEX replacement and maintenance budgets.</li>
+            <li><strong>4. Vendor &amp; Lifecycle Governance:</strong> Enforce architecture decision records (ADRs), infrastructure sizing audits, and end-of-support migration strategies.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods" class="section-card">
+    <div class="kicker">ENGINEERING &amp; ANALYTICS METHODOLOGY</div>
+    <h2>Analysis Methods Behind Network Decisions</h2>
+    <p class="section-desc">
+      Illustrative engineering curves demonstrating how operational telemetry, demand profiles, and asset health models guide network reinforcement and control-room readiness across power and water utilities.
+    </p>
+
+    <div class="method-tabs">
+      <button class="method-tab active" onclick="selectMethod(0)">Daily Demand Curve &amp; Peak Management</button>
+      <button class="method-tab" onclick="selectMethod(1)">Predictive Asset Health &amp; Loss Reduction</button>
+      <button class="method-tab" onclick="selectMethod(2)">Control Center Analytics Maturity</button>
+    </div>
+
+    <div class="chart-layout">
+      <div class="chart-svg-box" id="methodChart"></div>
+      <div id="methodExplain"></div>
+    </div>
+  </section>
+
+  <section id="experience" class="section-card">
+    <div class="kicker">15+ YEARS OF LEADERSHIP</div>
+    <h2>Career Progression &amp; Executive Track Record</h2>
+    <p class="section-desc">
+      Progressed from power plant commissioning and high-voltage network planning into enterprise asset management and national transmission Data &amp; AI architecture.
+    </p>
+
+    <div class="timeline">
+      <div class="role-card">
+        <div class="role-top">
+          <div class="role-title">Principal Consultant — Operation &amp; Control (Data &amp; AI Strategy)</div>
+          <div class="role-date">Aug 2025 – Present</div>
+        </div>
+        <div class="role-org">National Grid Saudi Arabia (via Intech) | Riyadh, KSA — 380/230 kV EHV &amp; 132/115/110 kV HV (70 GW+ Peak Load)</div>
+        <ul>
+          <li>Architecting the <strong>2040 Operations &amp; Control Data and AI Strategy</strong>, defining target layers, platforms, and IT/OT integration patterns across SCADA, EMS, OSIsoft PI, AMI, and MDM.</li>
+          <li>Driving delivery of the <strong>Advanced Reporting (AR)</strong> program integrating OSIsoft PI, SCADA, and MDM into a unified ingestion, storage, BI, and data science pipeline.</li>
+          <li>Built a <strong>10-year CAPEX and OPEX planning framework</strong> for the operational data function and led vendor infrastructure reviews (flagging LLM GPU capacity gaps early).</li>
+          <li>Authored the <strong>Control Centre Analytics Maturity Framework</strong> (descriptive to prescriptive), published at CIGRE GCC POWER 2026 and recognized by executive leadership.</li>
+        </ul>
+      </div>
+
+      <div class="role-card">
+        <div class="role-top">
+          <div class="role-title">Head of Data Analytics &amp; Asset Management</div>
+          <div class="role-date">Feb 2025 – Aug 2025</div>
+        </div>
+        <div class="role-org">K-Electric | Karachi, Pakistan — Vertically Integrated Utility (25M Customers)</div>
+        <ul>
+          <li>Established the <strong>enterprise Asset Management function</strong> from the ground up, unifying GIS network models, SAP PM work orders, AMI, and SCADA into a single asset risk view.</li>
+          <li>Linked asset health and reliability analytics directly to multi-year CAPEX prioritization and regulatory tariff submissions.</li>
+        </ul>
+      </div>
+
+      <div class="role-card">
+        <div class="role-top">
+          <div class="role-title">Head of Data Analytics &amp; Performance Improvement (and Lead Analytics)</div>
+          <div class="role-date">Aug 2021 – Feb 2025</div>
+        </div>
+        <div class="role-org">K-Electric | Karachi, Pakistan</div>
+        <ul>
+          <li>Built Pakistan's <strong>first utility Data Science function</strong> (15 data scientists and engineers) and delivered the Meter Data Management (MDMS) analytics platform.</li>
+          <li>Developed the <strong>10-year network transformation plan (~USD 1Bn)</strong>, securing full executive board and regulator approval.</li>
+          <li>Contributed to a <strong>~45% improvement in reliability KPIs</strong>, a 30% reduction in outages, and a 25% gain in operational efficiency.</li>
+        </ul>
+      </div>
+
+      <div class="role-card">
+        <div class="role-top">
+          <div class="role-title">Deputy General Manager — Network Planning, Asset Management &amp; Operations</div>
+          <div class="role-date">Aug 2012 – Aug 2021</div>
+        </div>
+        <div class="role-org">K-Electric | Karachi, Pakistan (Graduate Trainee to DGM)</div>
+        <ul>
+          <li>Directed multi-year network reinforcement plans, demand forecasting, load flow/contingency/fault-level studies, and voltage regulation programs.</li>
+          <li>Led techno-commercial risk assessments for major network CAPEX investments, including a PKR 45 Bn modernization program.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="architecture" class="section-card">
+    <div class="kicker">ENTERPRISE &amp; OT/IT CAPABILITIES</div>
+    <h2>Core Architecture Competencies &amp; Utility Stack</h2>
+    <p class="section-desc">
+      Grounded in TOGAF enterprise architecture practices and hands-on utility operational systems transferable across power and water infrastructure.
+    </p>
+
+    <div class="comp-grid">
+      <div class="comp-box">
+        <h4>Enterprise &amp; Solution Architecture</h4>
+        <p>TOGAF ADM cycle, baseline-to-target architecture, layered reference models, gap analysis, and 2040 platform migration roadmaps.</p>
+      </div>
+      <div class="comp-box">
+        <h4>OT/IT Integration &amp; Governance</h4>
+        <p>Single source of truth rules, OT/IT boundary security and ownership, Architecture Decision Records (ADRs), and vendor design audits.</p>
+      </div>
+      <div class="comp-box">
+        <h4>SCADA, Control &amp; Smart Metering</h4>
+        <p>SCADA real-time telemetry, EMS, OSIsoft PI historians, AMI/MDMS smart metering, GIS spatial topology, and hydraulic/electrical network planning.</p>
+      </div>
+      <div class="comp-box">
+        <h4>Enterprise Data, BI &amp; AI Platforms</h4>
+        <p>SAP PM / ISU / CRM, Dataiku, Talend, MongoDB, MicroStrategy, enterprise data lakes, and predictive maintenance ML models.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="speaking" class="section-card">
+    <div class="kicker">THOUGHT LEADERSHIP &amp; EDUCATION</div>
+    <h2>Global Speaking, Publications &amp; Credentials</h2>
+    <div class="pub-list" style="margin-top: 16px;">
+      <div class="pub-item">
+        <span class="pub-tag">CIGRE GCC POWER 2026</span>
+        <h4>Main Author — Control Centre Analytics Maturity</h4>
+        <p>"An Analytics Maturity Framework: National Grid Journey From Descriptive To Prescriptive Analytics Support In Control Centre."</p>
+      </div>
+      <div class="pub-item">
+        <span class="pub-tag">GIUF 2026 (Dhahran) &amp; CWIEME Berlin 2026</span>
+        <h4>Conference Speaker &amp; Panelist</h4>
+        <p>Closing the AI adoption gap in utilities and advancing asset intelligence in critical infrastructure networks.</p>
+      </div>
+      <div class="pub-item">
+        <span class="pub-tag">Education &amp; Registration</span>
+        <h4>BE Electrical Engineering &amp; MBA</h4>
+        <p>NED University of Engineering &amp; Technology (BE) | Institute of Business Management (MBA) | Saudi Council of Engineers (SCE) Registered.</p>
+      </div>
+      <div class="pub-item">
+        <span class="pub-tag">Published Author</span>
+        <h4>The Burden of Success (TWS Publications)</h4>
+        <p>Author and executive voice on leadership, organizational transformation, and engineering-led strategy (13,280+ LinkedIn followers).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-card">
+    <div class="kicker">EXECUTIVE &amp; ADVISORY INQUIRIES</div>
+    <h2>Direct Contact — Riyadh, Saudi Arabia</h2>
+    <p class="section-desc">
+      Available in Riyadh for Director and Principal-level leadership opportunities across Power &amp; Water Network Modernization, Control Center Operations, Asset Management, and Utility AI.
+    </p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span>Email</span>
+        <a href="mailto:hmnoman.ansari@gmail.com">hmnoman.ansari@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <span>Mobile / WhatsApp (KSA)</span>
+        <a href="tel:+966539560968">+966 53 956 0968</a>
+      </div>
+      <div class="contact-card">
+        <span>Location &amp; Status</span>
+        <strong>Riyadh, KSA (SCE Registered | Qiwa Transferable)</strong>
+      </div>
+      <div class="contact-card">
+        <span>LinkedIn</span>
+        <a href="https://www.linkedin.com/in/hafiz-muhammad-noman" target="_blank" rel="noopener">linkedin.com/in/hafiz-muhammad-noman</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+  const chainData = [
+    {
+      title: "01. Network Planning & Capacity Expansion (Power & Water Networks)",
+      desc: "Long-term demand forecasting, load flow, contingency, and network capacity engineering to ensure transmission corridors and trunk distribution networks handle peak demand growth, renewable integration, and mega-project loads.",
+      tags: ["Load Flow & Network Studies", "Substation & Corridor Reinforcement", "Peak Capacity Planning", "Infrastructure Readiness"]
+    },
+    {
+      title: "02. Operations & Control Centers (SCADA, EMS & OSIsoft PI)",
+      desc: "Architecting real-time operational data flows for National and Regional Control Centers across a 70 GW+ peak network—progressing control room tools from descriptive reporting to prescriptive decision support.",
+      tags: ["SCADA & EMS Architecture", "OSIsoft PI Historian", "Control Room Maturity (CIGRE 2026)", "Real-Time Telemetry & Pressure/Load Monitoring"]
+    },
+    {
+      title: "03. Enterprise OT/IT Integration & Single Source of Truth",
+      desc: "Bridging operational technology (SCADA, PI, AMI/MDM smart meters) with enterprise IT platforms (GIS spatial models, SAP PM/ISU/CRM, Data Lakes) under strict data governance, ownership rules, and lifecycle migration plans.",
+      tags: ["TOGAF Target Architecture", "Smart Metering (AMI & MDMS)", "GIS & SAP PM Integration", "Data Governance & Quality"]
+    },
+    {
+      title: "04. Enterprise Asset Management & Predictive Health",
+      desc: "Building unified asset registers and condition-based risk models across substations, pumping stations, and transmission corridors to reduce reactive maintenance by 30% and prevent critical infrastructure outages or losses.",
+      tags: ["Asset Health Indexing", "Predictive Maintenance AI", "30% Less Reactive Work", "Outage & Non-Revenue Loss Reduction"]
+    },
+    {
+      title: "05. Bankable CAPEX/OPEX Roadmaps & Regulatory Alignment",
+      desc: "Translating technical modernization and AI strategies into 10-year funded investment frameworks and Multi-Year Tariff (MYT) regulatory submissions—including a ~USD 1Bn approved transformation plan.",
+      tags: ["10-Year CAPEX/OPEX Frameworks", "~USD 1Bn Business Case", "Regulatory Tariff Submissions", "Vendor & Compute Infrastructure Audits"]
+    }
+  ];
+
+  function selectChain(idx) {
+    const btns = document.querySelectorAll(".step-btn");
+    btns.forEach((b, i) => b.classList.toggle("active", i === idx));
+    const item = chainData[idx];
+    document.getElementById("chainPanel").innerHTML = `
+      <h3>${item.title}</h3>
+      <p>${item.desc}</p>
+      <div class="tag-list">
+        ${item.tags.map(t => `<span class="tag">${t}</span>`).join("")}
+      </div>
+    `;
+  }
+
+  function toggleAcc(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.toggle("open");
+    btn.querySelector(".icon").textContent = isOpen ? "−" : "+";
+  }
+
+  const methodData = [
+    {
+      svg: `<svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
+        <line x1="40" y1="185" x2="435" y2="185" stroke="var(--border)" stroke-width="1.5"/>
+        <line x1="40" y1="25" x2="40" y2="185" stroke="var(--border)" stroke-width="1.5"/>
+        <line x1="40" y1="65" x2="435" y2="65" stroke="var(--accent-teal)" stroke-width="1" stroke-dasharray="4 4"/>
+        <text x="46" y="58" fill="var(--accent-teal)" font-size="10" font-weight="700">Network Capacity / N-1 Reinforcement Threshold</text>
+        <path d="M 40 155 Q 110 165, 170 115 T 290 42 T 375 88 T 435 140" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M 40 155 Q 110 160, 170 118 T 290 78 T 375 95 T 435 135" fill="none" stroke="var(--accent-teal)" stroke-width="2.5" stroke-dasharray="5 3"/>
+        <circle cx="290" cy="42" r="5" fill="var(--accent)"/>
+        <text x="255" y="32" fill="var(--text)" font-size="10" font-weight="700">Unshifted Peak</text>
+        <text x="40" y="204" fill="var(--text-muted)" font-size="10">00:00</text>
+        <text x="165" y="204" fill="var(--text-muted)" font-size="10">08:00</text>
+        <text x="275" y="204" fill="var(--text-muted)" font-size="10">15:00 Peak</text>
+        <text x="405" y="204" fill="var(--text-muted)" font-size="10">23:00</text>
+      </svg>`,
+      title: "Daily Demand Curve & Peak Reinforcement Optimization",
+      desc: "System peak demand dictates substation, pumping, line, and generation capacity requirements. Combining smart meter interval data with SCADA telemetry identifies localized bottlenecks—enabling targeted reinforcement instead of blanket CAPEX."
+    },
+    {
+      svg: `<svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
+        <line x1="40" y1="185" x2="435" y2="185" stroke="var(--border)" stroke-width="1.5"/>
+        <line x1="40" y1="25" x2="40" y2="185" stroke="var(--border)" stroke-width="1.5"/>
+        <path d="M 45 45 Q 180 52, 265 95 T 425 175" fill="none" stroke="#ef4444" stroke-width="2.8" stroke-dasharray="4 4"/>
+        <path d="M 45 45 Q 195 50, 285 78 T 425 105" fill="none" stroke="var(--accent)" stroke-width="3.2"/>
+        <circle cx="285" cy="78" r="5" fill="var(--accent-teal)"/>
+        <text x="235" y="66" fill="var(--accent-teal)" font-size="10" font-weight="700">Condition-Based Intervention</text>
+        <text x="315" y="168" fill="#ef4444" font-size="10" font-weight="700">Unmitigated Failure / Loss Risk</text>
+        <text x="40" y="204" fill="var(--text-muted)" font-size="10">Year 0</text>
+        <text x="225" y="204" fill="var(--text-muted)" font-size="10">Mid-Life</text>
+        <text x="395" y="204" fill="var(--text-muted)" font-size="10">Year 25+</text>
+      </svg>`,
+      title: "Predictive Asset Health & Loss Reduction",
+      desc: "Integrating real-time historian telemetry (OSIsoft PI), SAP PM maintenance history, and GIS criticality scores produces an objective Health & Risk Index—cutting reactive maintenance by 30% and reducing technical and non-revenue losses."
+    },
+    {
+      svg: `<svg viewBox="0 0 460 220" xmlns="http://www.w3.org/2000/svg">
+        <rect x="45" y="135" width="80" height="45" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+        <text x="85" y="161" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">1. Descriptive</text>
+        <rect x="142" y="105" width="80" height="75" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+        <text x="182" y="146" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">2. Diagnostic</text>
+        <rect x="239" y="72" width="80" height="108" rx="6" fill="var(--accent-soft)" stroke="var(--accent-teal)" stroke-width="1.5"/>
+        <text x="279" y="130" text-anchor="middle" fill="var(--text)" font-size="10" font-weight="700">3. Predictive</text>
+        <rect x="336" y="38" width="85" height="142" rx="6" fill="var(--accent)" />
+        <text x="378" y="112" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">4. Prescriptive</text>
+        <text x="230" y="204" text-anchor="middle" fill="var(--text-muted)" font-size="10">CIGRE GCC POWER 2026 Control Centre Maturity Progression</text>
+      </svg>`,
+      title: "Control Centre Analytics Maturity (Descriptive to Prescriptive)",
+      desc: "Based on my CIGRE GCC POWER 2026 framework: moving utility control rooms from static historical dashboards to automated root-cause diagnostics, contingency forecasting, and prescriptive operator decision support."
+    }
+  ];
+
+  function selectMethod(idx) {
+    document.querySelectorAll(".method-tab").forEach((t, i) => t.classList.toggle("active", i === idx));
+    const m = methodData[idx];
+    document.getElementById("methodChart").innerHTML = m.svg;
+    document.getElementById("methodExplain").innerHTML = `
+      <h3 style="font-size:1.05rem; margin-bottom:8px;">${m.title}</h3>
+      <p style="font-size:0.9rem; color:var(--text-muted);">${m.desc}</p>
+    `;
+  }
+
+  function toggleTheme() {
+    const html = document.documentElement;
+    const isDark = html.getAttribute("data-theme") === "dark";
+    html.setAttribute("data-theme", isDark ? "light" : "dark");
+    document.getElementById("themeToggle").textContent = isDark ? "Theme: Light" : "Theme: Dark";
+  }
+
+  selectChain(0);
+  selectMethod(0);
+</script>
+</body>
+</html>

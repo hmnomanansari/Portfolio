@@ -651,6 +651,12 @@
     color: var(--accent);
   }
 
+  /* Strategy */
+  .sh { font-size: 1.08rem; margin: 26px 0 12px; }
+  .ans { border-top: 2px solid var(--accent); } .ans > div { display: grid; grid-template-columns: 1fr 1.4fr 1.4fr; gap: 4px 22px; padding: 11px 0; border-bottom: 1px solid var(--border); font-size: 0.93rem; }
+  .ans .ah { color: var(--text-muted); font-size: 0.85rem; padding: 8px 0; } .ans i { display: none; font-style: normal; color: var(--accent); font-size: 0.82rem; }
+  .nav-links { scrollbar-width: none; } .nav-links::-webkit-scrollbar { display: none; }
+  @media (max-width: 760px) { .ans .ah { display: none; } .ans > div { grid-template-columns: 1fr; } .ans i { display: block; } }
   /* Smart grid and storage */
   @media (max-width: 760px) { #renewables .chart-layout { padding: 14px; } #renewables svg text { font-size: 15px; } }
   .chain-steps { grid-template-columns: repeat(3, 1fr); }
@@ -690,6 +696,7 @@
     <div class="brand">HAFIZ MUHAMMAD NOMAN</div>
     <div class="nav-links">
       <a href="#value-chain">Value Chain</a>
+      <a href="#strategy">Strategy 2040</a>
       <a href="#smart-grid">Smart Grid</a>
       <a href="#renewables">Renewables &amp; BESS</a>
       <a href="#impact">Impact</a>
@@ -772,6 +779,27 @@
     <div class="chain-panel" id="chainPanel">
       <!-- Populated by JS -->
     </div>
+  </section>
+
+  <!-- STRATEGY 2040 -->
+  <section id="strategy" class="section-card">
+    <div class="kicker">STRATEGY 2040</div>
+    <h2>Operations &amp; Control Strategy: The Path to a Self-Healing Grid</h2>
+    <p class="section-desc">Renewables and data centers are changing how the grid behaves, and operators have less time to decide. The strategy starts from those challenges and moves the control room forward one proven level at a time.</p>
+    <h3 class="sh">1. The challenges, and how each one is answered</h3><div class="ans"><div class="ah"><span>Challenge</span><span>Engineering answer</span><span>Data and AI answer</span></div><div><b>Renewable swings</b><p><i>Engineering</i>Flexible reserves and battery storage</p><p><i>Data and AI</i>Solar, wind and load forecasts for operators</p></div><div><b>Low inertia</b><p><i>Engineering</i>Fast frequency response and grid support</p><p><i>Data and AI</i>Live inertia view with early warning</p></div><div><b>Congestion</b><p><i>Engineering</i>Contingency routes and targeted reinforcement</p><p><i>Data and AI</i>Security checks ahead of time, with ranked options</p></div><div><b>New large loads</b><p><i>Engineering</i>Staged capacity and peak shaving</p><p><i>Data and AI</i>Load forecasting by area and connection</p></div><div><b>Ageing assets</b><p><i>Engineering</i>Condition-based repair and replacement</p><p><i>Data and AI</i>Health index and failure prediction</p></div></div>
+    <h3 class="sh">2. Five levels, each built on trust in the one before</h3><ol class="flow"><li><b>See</b><span>One trusted view of what happened</span></li><li><b>Understand</b><span>Causes and patterns behind events</span></li><li><b>Predict</b><span>Early warning of load, weather and risk</span></li><li><b>Recommend</b><span>Ranked options for the operator</span></li><li><b>Self-heal</b><span>Automatic action inside approved limits</span></li></ol>
+    <p class="section-desc" style="margin-bottom:0">Advanced Reporting builds the first two levels. Without trusted data, operators have no reason to act on a model.</p>
+    <h3 class="sh">3. How AI helps the operator</h3><div class="comp-grid three">
+      <div class="comp-box"><h4>Copilots answer</h4><p>An operator or planner asks in plain language and gets an answer with its source.</p></div>
+      <div class="comp-box"><h4>Agents watch and advise</h4><p>They follow weather, load and assets, warn early and suggest an action.</p></div>
+      <div class="comp-box"><h4>Workflows act within limits</h4><p>Forecast, security check and response run together. People set the limits and can stop it at any time.</p></div>
+      </div>
+    <h3 class="sh">4. Principles that guide every step</h3><div class="comp-grid four">
+      <div class="comp-box"><h4>Trust before intelligence</h4><p>Fix the data first, then build the model.</p></div>
+      <div class="comp-box"><h4>Start from the decision</h4><p>Build for what the operator must decide.</p></div>
+      <div class="comp-box"><h4>People set the limits</h4><p>AI acts only where people have approved.</p></div>
+      <div class="comp-box"><h4>Funded and phased</h4><p>Every level is tied to a yearly CAPEX and OPEX plan.</p></div>
+      </div>
   </section>
 
   <!-- SMART GRID -->
